@@ -162,6 +162,16 @@ O arquivo `render.yaml` na raiz do projeto configura automaticamente os dois ser
 
 ---
 
+## 🎨 Protótipo e Design (Figma)
+
+Antes da implementação, o grupo prototipou a plataforma no Figma (projeto anterior, MVP AIBox). Parte das telas desenhadas foi aproveitada na versão final.
+
+* 📄 **Histórias de usuário:** [Acessar PDF](https://github.com/ArchangelLoer/CESAR_Squad16/blob/main/docs/historias_usuario_squad16.pdf)
+* 🎨 **Protótipo de baixa fidelidade (Figma):** [Acessar protótipo](https://www.figma.com/design/XmK2FAJqpqz33PFxcNuZdE/Sem-t%C3%ADtulo?node-id=0-1&t=HQwXetTn129vI3Iw-1)
+* 🎥 **Screencast do protótipo:** [Assistir no YouTube](https://youtu.be/2EmizW1yJvg?si=9PMVLK93Ir1tXMO8)
+
+---
+
 ## 🤖 Engenharia de Prompt
 
 O ecossistema de inteligência artificial da plataforma foi desenvolvido com foco em robustez estrutural e rastreabilidade técnica. A documentação completa exigida pelo edital foi dividida para melhor legibilidade:
